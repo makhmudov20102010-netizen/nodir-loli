@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nodir Loli</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">Nodir Loli</p>
+          <h1>Yorug'likni qutqaring</h1>
+        </div>
+        <button id="start-btn" class="primary-btn">Boshlash</button>
+      </header>
+
+      <div class="hud">
+        <div class="chip"><span>Ball</span><strong id="score">0</strong></div>
+        <div class="chip"><span>Hayot</span><strong id="lives">3</strong></div>
+        <div class="chip"><span>Vaqt</span><strong id="time">30</strong></div>
+      </div>
+
+      <canvas id="gameCanvas" width="900" height="500" aria-label="Qora o'yin maydoni"></canvas>
+
+      <div id="message" class="message visible">
+        <h2>Nodir Loli</h2>
+        <p>Yashil to'plarni terib oling. Qizil dushmanlardan qoching.</p>
+        <div class="qr-box">
+          <img id="game-qr" alt="Nodir Loli o'yinining QR kodi" />
+          <span>Telefon orqali skanerlang</span>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
